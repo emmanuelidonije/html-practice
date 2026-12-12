@@ -11,7 +11,7 @@ body {
   padding: 24px;
 }
 h1 {
-  color: #7a4a21;
+  color: #800000;
 }
 
 .tagline {
@@ -22,4 +22,19 @@ h1 {
   line-height: 1.8;
   list-style: none;
   padding: 0;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid #d8d8d8;
+  margin-bottom: 32px;
+}
+nav a {
+  color: #800000;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
 }
