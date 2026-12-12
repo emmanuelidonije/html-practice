@@ -6,6 +6,9 @@ body {
   font-family: Georgia, serif;
   background-color: #faf7f1;
   color: #222222;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px;
 }
 h1 {
   color: #7a4a21;
@@ -18,4 +21,5 @@ h1 {
 .services {
   line-height: 1.8;
   list-style: none;
+  padding: 0;
 }
