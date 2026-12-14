@@ -36,7 +36,17 @@ h1 {
   line-height: 1.8;
   list-style: none;
   padding: 0;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
 }
+.service-card {
+  flex: 1 1 160px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
 nav {
   display: flex;
   gap: 20px;
