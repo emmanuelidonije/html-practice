@@ -90,3 +90,10 @@ header {
   justify-content: space-between;
   align-items: center;
 }
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 0;
+}
