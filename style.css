@@ -41,6 +41,8 @@ h1 {
   flex-wrap: wrap;
 }
 .service-card {
+  display: flex;
+  flex-direction: column;
   flex: 1 1 160px;
   padding: 20px;
   border: 1px solid #ccc;
@@ -96,4 +98,34 @@ footer {
   gap: 24px;
   flex-wrap: wrap;
   padding: 24px 0;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  background-color: white;
+  gap: 16px;
+}
+.hero-btn {
+  padding: 7px 15px;
+  background: maroon;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+}
+.card-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: auto;
+}
+.badge {
+  background: #800000;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 50px;
+  align-self: flex-end;
 }
