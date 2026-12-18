@@ -90,6 +90,9 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 footer {
   display: flex;
@@ -126,8 +129,22 @@ footer {
   color: white;
   padding: 5px 15px;
   border-radius: 50px;
-  align-self: flex-end;
+  position: absolute;
+  top: -12px;
+  right: 16px;
 }
 .popular {
   grid-column:;
+  position: relative;
+}
+.book-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #800000;
+  color: #faf7f1;
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  z-index: 10;
 }
