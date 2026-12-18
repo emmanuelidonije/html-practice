@@ -36,14 +36,13 @@ h1 {
   line-height: 1.8;
   list-style: none;
   padding: 0;
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
 }
 .service-card {
   display: flex;
   flex-direction: column;
-  flex: 1 1 160px;
   padding: 20px;
   border: 1px solid #ccc;
   text-align: center;
@@ -128,4 +127,7 @@ footer {
   padding: 5px 15px;
   border-radius: 50px;
   align-self: flex-end;
+}
+.popular {
+  grid-column:;
 }
